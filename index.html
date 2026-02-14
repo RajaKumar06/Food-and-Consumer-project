@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PDS Dashboard</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+.header{
+    background:#ffffff;
+    padding:15px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+    border-bottom:3px solid #000;
+}
+
+.navbar{
+    background:#111;
+    color:#fff;
+    display:flex;
+    padding:12px 20px;
+    gap:25px;
+}
+
+.navbar a{
+    color:#fff;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.navbar a:hover{
+    color:#ff4500;
+}
+
+.container{
+    display:flex;
+    padding:20px;
+    gap:20px;
+}
+
+.sidebar{
+    width:20%;
+    background:#fff;
+    padding:15px;
+    border-radius:5px;
+}
+
+.sidebar h3{
+    margin-bottom:10px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    padding:10px 5px;
+    border-bottom:1px solid #ddd;
+    cursor:pointer;
+}
+
+.sidebar ul li:hover{
+    background-color: #00ffff;
+}
+
+.content{
+    width:55%;
+}
+
+.banner{
+    height:150px;
+    background:linear-gradient(to right,#3cb371,#66cc99);
+    border-radius:5px;
+    margin-bottom:20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.stats{
+    background:#000;
+    color:#fff;
+    padding:20px;
+    border-radius:5px;
+}
+
+.stats h2{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.stat-card{
+    background:#111;
+    padding:15px;
+    text-align:center;
+    border-radius:5px;
+}
+
+.stat-card h4{
+    color:#ff9900;
+    margin-bottom:8px;
+}
+
+.stat-card p{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.right-panel{
+    width:25%;
+}
+
+.right-box{
+    background:#fff;
+    margin-bottom:15px;
+    padding:12px;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.pink{ background:#ff2f7d; color:#fff;}
+.gray{ background:#555; color:#fff;}
+.yellow{ background:#ffc107;}
+.green{ background:#28a745; color:#fff;}
+.orange{ background:#ff9800; color:#fff;}
+.purple{ background:#9c27b0; color:#fff;}
+
+.visitors{
+    background:hsl(0, 84%, 65%);
+    padding:15px;
+    border-radius:5px;
+    text-align:center;
+    font-weight:bold;
+}
+ 
+#img1{
+    position: absolute;
+    left:20px;
+    top:3px;
+    height:100px;
+    width:100px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<img id="img1" src="https://epos.bihar.gov.in/images/logo.png" height="120px;" width="200px;">   
+Aadhaar enabled Public Distribution System -AePDS<br>
+Government of India <br>
+Food and Consumer Protection Department
+</div>
+
+<div class="navbar">
+    <a href="#">MIS</a>
+    <a href="#">FPS</a>
+    <a href="#">Sales</a>
+    <a href="#">UIDAI</a>
+    <a href="#">Allotment</a>
+    <a href="#">ONORC</a>
+    <a href="#">Grievance</a>
+    <a href="#">RC Movement</a>
+    <a href="#">Contacts</a>
+</div>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h3>Reports</h3>
+        <ul>
+            <li>PMGKAY</li>
+            <li>Detailed Transactions</li>
+            <li>RC Details</li>
+            <li>Stock Register</li>
+            <li>FPS Status</li>
+            <li>RC Transfer</li>
+            <li>Beneficiary Verification</li>
+            <li>% Distribution Status</li>
+            <li>Member Verification</li>
+            <li>Nominee Abstract</li>
+        </ul>
+    </div>
+
+    <div class="content">
+
+        <div class="banner">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAUTzd_jhnMZkIQ8Z6qjzb81C9pqe60jGq-Q&s" height="150px;" width="1500px;">
+        </div>
+
+        <div class="stats">
+            <h2>PDS Transactions - February 2026</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h4>Total Cards</h4>
+                    <p>2,02,26,103</p>
+                </div>
+
+                <div class="stat-card">
+                    <h4>Active Shops</h4>
+                    <p>12,757</p>
+                </div>
+
+                <div class="stat-card">
+                    <h4>Month Transactions</h4>
+                    <p>70,64,518</p>
+                </div>
+
+                <div class="stat-card">
+                    <h4>Total Shops</h4>
+                    <p>53,287</p>
+                </div>
+
+                <div class="stat-card">
+                    <h4>Today's Transactions</h4>
+                    <p>9,91,145</p>
+                </div>
+
+                <div class="stat-card">
+                    <h4>PMGKAY Cards</h4>
+                    <p>0</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="right-panel">
+        <div class="right-box pink">Civil Supplies</div>
+        <div class="right-box gray">Helpline</div>
+        <div class="right-box yellow">Awards</div>
+        <div class="right-box green">Related Links</div>
+        <div class="right-box orange">Price Chart</div>
+        <div class="right-box purple">Search Details</div>
+
+        <div class="visitors">
+            Visitors: 45,97,74,794
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
